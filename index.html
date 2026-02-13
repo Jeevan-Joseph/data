@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>For Aiswarya ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="stars"></canvas>
+
+<!-- OPTIONAL MUSIC (Create music folder or remove this block) -->
+<audio id="bgMusic" loop>
+    <source src="music/love.mp3" type="audio/mp3">
+</audio>
+
+<!-- ================= SCREEN 1 ================= -->
+<div class="screen active" id="screen1">
+    <div class="card">
+        <h1>Only For Aiswarya 💖</h1>
+        <input type="password" id="passwordInput" placeholder="Enter our journey ❤️">
+        <button onclick="checkPassword()">Unlock</button>
+    </div>
+</div>
+
+<!-- ================= SCREEN 2 ================= -->
+<div class="screen" id="screen2">
+    <div class="card">
+        <h1 class="typewriter"></h1>
+        <button onclick="nextScreenLove()">Next 💕</button>
+    </div>
+</div>
+
+<!-- ================= SCREEN LOVE ================= -->
+<div class="screen" id="screenLove">
+    <div class="card">
+        <h2>7 Beautiful Months With You ❤️</h2>
+        <p>
+            Aiswarya, these 7 months have been the most beautiful
+            chapter of my life. Every smile, every laugh,
+            every small moment with you means everything to me.
+            You are my peace, my happiness, my forever.
+            I love you always and forever. 💖
+        </p>
+        <button onclick="nextScreen(3)">See Our Memories ✨</button>
+    </div>
+</div>
+
+<!-- ================= SCREEN 3 MEMORY SLIDER ================= -->
+<div class="screen" id="screen3">
+
+    <div class="phone slider-container" id="slider">
+
+        <div class="memory">
+            <img src="images/photo1.jpg">
+            <div class="caption">7 months of magic ✨</div>
+        </div>
+
+        <div class="memory">
+            <video muted loop>
+                <source src="videos/memory1.mp4" type="video/mp4">
+            </video>
+            <div class="caption">Our happiest moment ❤️</div>
+        </div>
+
+        <div class="memory">
+            <img src="images/photo2.jpg">
+            <div class="caption">You are my peace 🌙</div>
+        </div>
+
+        <div class="memory">
+            <video muted loop>
+                <source src="videos/memory2.mp4" type="video/mp4">
+            </video>
+            <div class="caption">Laughing together forever 💕</div>
+        </div>
+
+        <div class="memory">
+            <video muted loop>
+                <source src="videos/memory3.mp4" type="video/mp4">
+            </video>
+            <div class="caption">Every second with you matters 💖</div>
+        </div>
+
+    </div>
+
+    <button class="nextBtn" onclick="nextScreen(4)">Next 💎</button>
+
+</div>
+
+<!-- ================= SCREEN 4 ================= -->
+<div class="screen" id="screen4">
+    <div class="card">
+        <h2>Will You Be My Valentine Forever? 💍❤️</h2>
+        <button onclick="yesAnswer()">YES 💕</button>
+        <button id="noBtn" onmouseover="moveButton()">NO 😜</button>
+        <canvas id="fireworks"></canvas>
+    </div>
+</div>
+<!-- ================= FINAL LOVE SCREEN ================= -->
+<div class="screen" id="screenFinal">
+    <div class="card">
+        <h1>She Said YES 💍❤️</h1>
+        <h2>Aiswarya & Jeevan Forever 💖</h2>
+
+        <img src="images/photo7.jpg" class="final-photo">
+
+        <p>
+            From the moment you came into my life,
+            everything became brighter.
+            I promise to love you, support you,
+            and stand beside you forever.
+            You are my always and forever. 💕
+        </p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
